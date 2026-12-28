@@ -1,6 +1,6 @@
 <!-- ================================================================ -->
 <!--  SYED TAUSEEF AHMED — GITHUB PROFILE README                       -->
-<!--  Replace `stauseefahmed` below with your exact GitHub username!  -->
+<!--  Replace stauseefahmed below with your exact GitHub username!  -->
 <!-- ================================================================ -->
 
 <p align="center">
@@ -22,9 +22,8 @@
 <img src="https://img.shields.io/badge/Status-Open%20to%20Audits%20%26%20Remote%20Roles-124849?style=for-the-badge&labelColor=092627&color=f59e0b" alt="Availability" />
 </p>
 
-### `>_` whoami
+>_ whoami
 
-```
 name: "Syed Tauseef Ahmed"
 role: "Team Lead – Cloud, Digital Infrastructure & Security"
 location: "Karachi, Pakistan (Remote Worldwide • Gulf / UK / EU Friendly)"
@@ -39,9 +38,9 @@ impact_highlights:
   - "~35% firewall policy drift reduction | ~40% admin overhead reduction | ~25% MTTR drop"
   - "50+ hands-on challenges completed on HackTheBox, TryHackMe & PortSwigger"
 
-```
 
-### 🛡️ Security Stack & Tooling
+
+🛡️ Security Stack & Tooling
 
 <p align="center">
 <img src="https://img.shields.io/badge/Palo_Alto_Networks-0d3536?style=flat-square&logo=paloaltonetworks&logoColor=2dd4bf" />
@@ -57,47 +56,70 @@ impact_highlights:
 <img src="https://img.shields.io/badge/ISO_27001_%7C_CIS_%7C_NIST-0d3536?style=flat-square&logoColor=2dd4bf" />
 </p>
 
-### 📂 Featured Case Studies *(Anonymized)*
+📂 Featured Case Studies (Anonymized)
 
-| \# | Case Study | Core Stack | Outcome | 
-| ----- | ----- | ----- | ----- | 
-| **01** | **Network VAPT & Firewall GAP Assessment** | NGFW, CIS, ISO 27001, CVSS | Actionable, manually validated PDF report | 
-| **02** | **Palo Alto HA Migration & Panorama Design** | PA-455 / PA-3440, Panorama, IPsec | Centralized control, ~35% less policy drift | 
-| **03** | **Cisco ISE 802.1X / EAP-TLS NAC Rollout** | Cisco ISE, AD CS PKI, Zero Trust | Certificate-based endpoint access control | 
+#
 
-> *Tip: Upload your 3 anonymized PDFs into a `/case-studies` folder in this repo and link each row above!*
+Case Study
 
-### 🎓 Certifications & Continuous Learning
+Core Stack
 
-* **Certificate in Cloud Cyber Security** — Al Nafi International College *(ID: `58904727-1`, Apr 2025)*
+Outcome
 
-* **AI Access Security: Features** — Palo Alto Networks *(ID: `C701408`, Dec 2026)*
+01
 
-* **AI in Cybersecurity Fundamentals** — Palo Alto Networks *(Dec 2026)*
+Network VAPT & Firewall GAP Assessment
 
-* **Responsible AI for Developers: Privacy & Safety** — Google Cloud *(Completion Badge)*
+NGFW, CIS, ISO 27001, CVSS
 
-* **Claude 101 & Claude Code 101** — Anthropic Claude Academy *(Completion Badges)*
+Actionable, manually validated PDF report
 
-* **AI Foundations & Applied AI Foundations** — OpenAI Academy *(Completion Badges)*
+02
 
-### 📊 Live GitHub Stats
+Palo Alto HA Migration & Panorama Design
+
+PA-455 / PA-3440, Panorama, IPsec
+
+Centralized control, ~35% less policy drift
+
+03
+
+Cisco ISE 802.1X / EAP-TLS NAC Rollout
+
+Cisco ISE, AD CS PKI, Zero Trust
+
+Certificate-based endpoint access control
+
+🎓 Certifications & Continuous Learning
+
+Certificate in Cloud Cyber Security — Al Nafi International College (ID: 58904727-1, Apr 2025)
+
+AI Access Security: Features — Palo Alto Networks (ID: C701408, Dec 2026)
+
+AI in Cybersecurity Fundamentals — Palo Alto Networks (Dec 2026)
+
+Responsible AI for Developers: Privacy & Safety — Google Cloud (Completion Badge)
+
+Claude 101 & Claude Code 101 — Anthropic Claude Academy (Completion Badges)
+
+AI Foundations & Applied AI Foundations — OpenAI Academy (Completion Badges)
+
+📊 Live GitHub Stats
 
 <!-- Replace stauseefahmed with your actual GitHub username to activate live stats! -->
 <p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=stauseefahmed&show_icons=true&hide_border=true&bg_color=092627&title_color=2dd4bf&icon_color=f59e0b&text_color=cde5e4&ring_color=2dd4bf" alt="GitHub Stats" />
 <img height="165" src="https://streak-stats.demolab.com?user=stauseefahmed&hide_border=true&background=092627&ring=2dd4bf&fire=f59e0b&currStreakLabel=2dd4bf&sideLabels=cde5e4&dates=9bc7c5&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
 </p>
 
-### 📬 Need a Security Audit or Remote Security Engineer?
+📬 Need a Security Audit or Remote Security Engineer?
 
-I help teams find and fix perimeter, network, and compliance gaps **without disrupting production**.
+I help teams find and fix perimeter, network, and compliance gaps without disrupting production.
 
-* 🛡️ **Firewall Rulebase Audit & CIS / ISO 27001 GAP Assessment** — fixed-scope via [Upwork](https://www.upwork.com/freelancers/~01521fd6e4b7a3f9db)
+🛡️ Firewall Rulebase Audit & CIS / ISO 27001 GAP Assessment — fixed-scope via Upwork
 
-* 🔍 **Network Vulnerability Assessment & CVSS Remediation Report** — fixed-scope via [Upwork](https://www.upwork.com/freelancers/~01521fd6e4b7a3f9db)
+🔍 Network Vulnerability Assessment & CVSS Remediation Report — fixed-scope via Upwork
 
-* 🤝 **Direct consulting or remote roles** — DM me on [LinkedIn](https://www.linkedin.com/in/sta786/)
+🤝 Direct consulting or remote roles — DM me on LinkedIn
 
 <p align="center">
 <img src="./github_footer.svg" alt="Animated footer wave" width="100%" />
