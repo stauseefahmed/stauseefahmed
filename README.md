@@ -17,7 +17,7 @@
 <!-- Quick Action Badges -->
 <p align="center">
 <a href="https://www.linkedin.com/in/sta786/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0f3d3e?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn" /></a>
-<a href="https://www.upwork.com/freelancers/\~01521fd6e4b7a3f9db"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-0f3d3e?style=for-the-badge&logo=upwork&logoColor=2dd4bf" alt="Upwork" /></a>
+<a href="https://www.upwork.com/freelancers/~01521fd6e4b7a3f9db"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-0f3d3e?style=for-the-badge&logo=upwork&logoColor=2dd4bf" alt="Upwork" /></a>
 <a href="mailto:s.tauseef.ahmed98@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20Out-0f3d3e?style=for-the-badge&logo=gmail&logoColor=f59e0b" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Status-Open%20to%20Audits%20%26%20Remote%20Roles-124849?style=for-the-badge&labelColor=092627&color=f59e0b" alt="Availability" />
 </p>
@@ -45,16 +45,16 @@ impact_highlights:
 
 <p align="center">
 <img src="https://img.shields.io/badge/Palo_Alto_Networks-0d3536?style=flat-square&logo=paloaltonetworks&logoColor=2dd4bf" />
-<img src="https://img.shields.io/badge/FortiGate\_%26_FortiADC-0d3536?style=flat-square&logo=fortinet&logoColor=2dd4bf" />
+<img src="https://img.shields.io/badge/FortiGate_%26_FortiADC-0d3536?style=flat-square&logo=fortinet&logoColor=2dd4bf" />
 <img src="https://img.shields.io/badge/Juniper_SRX-0d3536?style=flat-square&logo=junipernetworks&logoColor=2dd4bf" />
-<img src="https://img.shields.io/badge/Cisco_ISE\_&*FTD-0d3536?style=flat-square&logo=cisco&logoColor=2dd4bf" />
+<img src="https://img.shields.io/badge/Cisco_ISE_%26_FTD-0d3536?style=flat-square&logo=cisco&logoColor=2dd4bf" />
 <img src="https://img.shields.io/badge/Sophos-0d3536?style=flat-square&logoColor=2dd4bf" />
 <img src="https://img.shields.io/badge/Red_Hat_Linux-0d3536?style=flat-square&logo=redhat&logoColor=2dd4bf" />
 <img src="https://img.shields.io/badge/Python-0d3536?style=flat-square&logo=python&logoColor=f59e0b" />
 <img src="https://img.shields.io/badge/Bash-0d3536?style=flat-square&logo=gnubash&logoColor=2dd4bf" />
 <img src="https://img.shields.io/badge/Burp_Suite-0d3536?style=flat-square&logo=burpsuite&logoColor=f59e0b" />
-<img src="https://img.shields.io/badge/Nessus*&*VAPT-0d3536?style=flat-square&logoColor=2dd4bf" />
-<img src="https://img.shields.io/badge/ISO_27001*%7C_CIS\_%7C_NIST-0d3536?style=flat-square&logoColor=2dd4bf" />
+<img src="https://img.shields.io/badge/Nessus_%26_VAPT-0d3536?style=flat-square&logoColor=2dd4bf" />
+<img src="https://img.shields.io/badge/ISO_27001_%7C_CIS_%7C_NIST-0d3536?style=flat-square&logoColor=2dd4bf" />
 </p>
 
 ### 📂 Featured Case Studies *(Anonymized)*
@@ -62,7 +62,7 @@ impact_highlights:
 | \# | Case Study | Core Stack | Outcome | 
 | ----- | ----- | ----- | ----- | 
 | **01** | **Network VAPT & Firewall GAP Assessment** | NGFW, CIS, ISO 27001, CVSS | Actionable, manually validated PDF report | 
-| **02** | **Palo Alto HA Migration & Panorama Design** | PA-455 / PA-3440, Panorama, IPsec | Centralized control, \~35% less policy drift | 
+| **02** | **Palo Alto HA Migration & Panorama Design** | PA-455 / PA-3440, Panorama, IPsec | Centralized control, ~35% less policy drift | 
 | **03** | **Cisco ISE 802.1X / EAP-TLS NAC Rollout** | Cisco ISE, AD CS PKI, Zero Trust | Certificate-based endpoint access control | 
 
 > *Tip: Upload your 3 anonymized PDFs into a `/case-studies` folder in this repo and link each row above!*
@@ -93,9 +93,9 @@ impact_highlights:
 
 I help teams find and fix perimeter, network, and compliance gaps **without disrupting production**.
 
-* 🛡️ **Firewall Rulebase Audit & CIS / ISO 27001 GAP Assessment** — fixed-scope via [Upwork](https://www.google.com/search?q=https%3A%2F%2Fwww.upwork.com%2Ffreelancers%2F%7E01521fd6e4b7a3f9db)
+* 🛡️ **Firewall Rulebase Audit & CIS / ISO 27001 GAP Assessment** — fixed-scope via [Upwork](https://www.upwork.com/freelancers/~01521fd6e4b7a3f9db)
 
-* 🔍 **Network Vulnerability Assessment & CVSS Remediation Report** — fixed-scope via [Upwork](https://www.google.com/search?q=https%3A%2F%2Fwww.upwork.com%2Ffreelancers%2F%7E01521fd6e4b7a3f9db)
+* 🔍 **Network Vulnerability Assessment & CVSS Remediation Report** — fixed-scope via [Upwork](https://www.upwork.com/freelancers/~01521fd6e4b7a3f9db)
 
 * 🤝 **Direct consulting or remote roles** — DM me on [LinkedIn](https://www.linkedin.com/in/sta786/)
 
