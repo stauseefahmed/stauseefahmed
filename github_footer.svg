@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Animated wave footer">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#092627"/>
+      <stop offset="50%" stop-color="#124849"/>
+      <stop offset="100%" stop-color="#092627"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#waveGrad2)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,45 C300,90 600,10 900,55 C1050,75 1140,40 1200,35 L1200,100 L0,100 Z;
+              M0,55 C280,15 620,85 920,38 C1060,18 1140,58 1200,52 L1200,100 L0,100 Z;
+              M0,45 C300,90 600,10 900,55 C1050,75 1140,40 1200,35 L1200,100 L0,100 Z"/>
+  </path>
+  <path fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0,62 C260,30 580,95 880,58 C1040,38 1130,68 1200,60 L1200,100 L0,100 Z;
+              M0,52 C320,88 600,26 900,66 C1050,82 1140,48 1200,50 L1200,100 L0,100 Z;
+              M0,62 C260,30 580,95 880,58 C1040,38 1130,68 1200,60 L1200,100 L0,100 Z"/>
+  </path>
+</svg>

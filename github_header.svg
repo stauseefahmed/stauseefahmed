@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Syed Tauseef Ahmed — Cybersecurity &amp; Network Defense Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071e1f"/>
+      <stop offset="50%" stop-color="#0d3536"/>
+      <stop offset="100%" stop-color="#092627"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#2dd4bf" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#2dd4bf" opacity="0.16"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="300" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Base Background -->
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect width="1200" height="300" fill="url(#glow)"/>
+
+    <!-- Animated Subtle Scanline -->
+    <rect x="0" y="-80" width="1200" height="80" fill="url(#scanGrad)">
+      <animate attributeName="y" from="-80" to="300" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Animated Circuit Grid Nodes -->
+    <g stroke="#2dd4bf" stroke-width="1" stroke-opacity="0.22" fill="none">
+      <path d="M 860 55 L 985 150 L 1110 72"/>
+      <path d="M 875 240 L 985 150 L 1125 228"/>
+      <path d="M 985 42 L 985 258"/>
+    </g>
+
+    <!-- Radar Rings (pulsing) -->
+    <g transform="translate(985, 150)">
+      <circle r="54" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.5">
+        <animate attributeName="r" values="52;118" dur="3.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="54" fill="none" stroke="#2dd4bf" stroke-width="1.2" opacity="0.4">
+        <animate attributeName="r" values="52;118" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="76" fill="none" stroke="#2dd4bf" stroke-width="1" stroke-dasharray="6 6" opacity="0.45">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="106" fill="none" stroke="#2dd4bf" stroke-width="1" opacity="0.22"/>
+
+      <!-- Pulsing Shield Center -->
+      <polygon points="0,-46 38,-30 34,12 0,46 -34,12 -38,-30" fill="#0d3536" stroke="#2dd4bf" stroke-width="2.5">
+        <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="2.8s" repeatCount="indefinite"/>
+      </polygon>
+      <polyline points="-14,2 -3,14 17,-11" fill="none" stroke="#f59e0b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Glowing Nodes -->
+    <g fill="#2dd4bf">
+      <circle cx="860" cy="55" r="3.5"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="1110" cy="72" r="3.5"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="875" cy="240" r="3.5"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="1125" cy="228" r="3.5"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.5s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- Left Content -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <!-- Eyebrow pill -->
+      <rect x="64" y="54" width="290" height="28" rx="14" fill="#124849" fill-opacity="0.75" stroke="#2dd4bf" stroke-opacity="0.45"/>
+      <circle cx="82" cy="68" r="4" fill="#f59e0b">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="95" y="73" fill="#2dd4bf" font-size="12" font-weight="700" letter-spacing="1.4">CYBERSECURITY  •  ZERO TRUST</text>
+
+      <!-- Main Name -->
+      <text x="64" y="142" fill="#ffffff" font-size="50" font-weight="800" letter-spacing="-0.5">Syed Tauseef Ahmed</text>
+
+      <!-- Role Subtitle -->
+      <text x="64" y="182" fill="#cde5e4" font-size="21" font-weight="500">Team Lead — Cloud, Network &amp; AI Security Defense</text>
+
+      <!-- Accent Line -->
+      <rect x="64" y="204" width="520" height="2.5" fill="url(#lineGrad)" rx="1.5"/>
+
+      <!-- Bottom Quick Chips -->
+      <text x="64" y="236" fill="#9bc7c5" font-size="15" font-weight="600" letter-spacing="0.4">
+        VAPT  •  Firewall Rulebase Audits  •  ISO 27001 / CIS / NIST  •  Palo Alto &amp; Cisco ISE
+      </text>
+      <text x="64" y="264" fill="#f59e0b" font-size="13" font-weight="600" letter-spacing="0.6">
+        KARACHI, PK  •  REMOTE WORLDWIDE  •  OPEN TO AUDITS &amp; SECURITY ROLES
+      </text>
+    </g>
+
+    <!-- Border & Bottom Accent -->
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="18" fill="none" stroke="#2dd4bf" stroke-opacity="0.28" stroke-width="1.5"/>
+    <rect x="0" y="294" width="1200" height="6" fill="url(#lineGrad)"/>
+  </g>
+</svg>
